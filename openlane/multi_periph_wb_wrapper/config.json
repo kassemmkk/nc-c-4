@@ -1,0 +1,23 @@
+{
+    "DESIGN_NAME": "multi_periph_wb_wrapper",
+    "FP_PDN_MULTILAYER": false,
+    "CLOCK_PORT": "wb_clk_i",
+    "CLOCK_PERIOD": 25,
+    "VERILOG_FILES": [
+        "dir::../../verilog/rtl/multi_periph_wb_wrapper.v",
+        "dir::../../verilog/rtl/multi_channel_pwm_wb.v",
+        "dir::../../ip/CF_IP_UTIL/hdl/cf_util_lib.v",
+        "dir::../../ip/EF_IP_UTIL/hdl/ef_util_lib.v",
+        "dir::../../ip/CF_SPI/hdl/rtl/CF_SPI.v",
+        "dir::../../ip/CF_SPI/hdl/rtl/spi_master.v",
+        "dir::../../ip/CF_SPI/hdl/rtl/bus_wrappers/CF_SPI_WB.v",
+        "dir::../../ip/EF_I2C/hdl/rtl/i2c_master.v",
+        "dir::../../ip/EF_I2C/hdl/rtl/i2c_master_wbs_16.v",
+        "dir::../../ip/EF_I2C/hdl/rtl/i2c_master_wbs_8.v",
+        "dir::../../ip/EF_I2C/hdl/rtl/axis_fifo.v",
+        "dir::../../ip/EF_I2C/hdl/rtl/bus_wrappers/EF_I2C_WB.v"
+    ],
+    "FP_CORE_UTIL": 40,
+    "PL_TARGET_DENSITY": 0.6,
+    "SYNTH_STRATEGY": "AREA 0"
+}
